@@ -29,16 +29,6 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Node.js (for SEO scripts)
-        uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-
-      - name: Run SEO batch fix
-        run: node scratch/seo_fix_all.js
-        # Note: scratch/ is gitignored so this runs on the checked-out source.
-        # The fixes are applied before the site is uploaded to Pages.
-
       - name: Setup GitHub Pages
         uses: actions/configure-pages@v5
 

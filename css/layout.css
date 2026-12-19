@@ -8,22 +8,27 @@
   width: 100%;
   max-width: var(--container-max);
   margin: 0 auto;
-  padding: 0 40px;
+  padding: 0 20px;
 }
 
 .wrap-reading {
   width: 100%;
   max-width: var(--container-read);
   margin: 0 auto;
-  padding: 0 32px;
+  padding: 0 20px;
 }
 
 .wrap-fluid {
   width: 100%;
-  padding: 0 40px;
+  padding: 0 20px;
 }
 
 /* ─── SECTION SPACING & RHYTHM ──────────────────────── */
+section[id] {
+  scroll-margin-top: 96px;
+}
+
+.sp,
 .sp-section {
   padding: var(--sp-section) 0;
   position: relative;
@@ -221,10 +226,10 @@
 }
 
 .section-meta .index-num {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.8rem;
-  color: var(--accent);
-  font-weight: 500;
+  font-family: var(--font);
+  font-size: 0.85rem;
+  color: var(--red);
+  font-weight: 600;
 }
 
 .section-intro {

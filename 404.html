@@ -7,7 +7,6 @@
   <title>Page Not Found — Prince Yadav Zoho Consultant</title>
   <meta name="description" content="The page you're looking for doesn't exist. Browse Prince Yadav's Zoho consulting services, case studies, and insights." />
   <meta name="robots" content="noindex, follow" />
-  <link rel="canonical" href="https://princeyadav7.github.io/princeyadav.github.io/" />
   <script>
     if (location.hostname === 'princeyadav7.github.io') {
       document.write('<base href="/princeyadav.github.io/">');
@@ -24,7 +23,7 @@
   <meta property="og:url" content="https://princeyadav7.github.io/princeyadav.github.io/" />
 
   <!-- Theme -->
-  <meta name="theme-color" content="#0f1117" />
+  <meta name="theme-color" content="#FFFFFF" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -49,21 +48,22 @@
     }
 
     .error-code {
-      font-family: 'JetBrains Mono', monospace;
+      font-family: var(--font);
       font-size: clamp(5rem, 15vw, 9rem);
-      font-weight: 500;
-      color: var(--border-strong);
+      font-weight: 700;
+      color: var(--black);
       line-height: 1;
       letter-spacing: -0.04em;
       margin-bottom: 8px;
     }
 
     .error-mono {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.72rem;
+      font-family: var(--font);
+      font-size: 0.78rem;
+      font-weight: 600;
       letter-spacing: 0.1em;
       text-transform: uppercase;
-      color: var(--accent);
+      color: var(--red);
       margin-bottom: 24px;
     }
 
@@ -165,10 +165,9 @@
 
       <div class="error-nav-label">Browse by section</div>
       <div class="error-nav-links">
-        <a href="services/zoho-crm-development/" class="error-nav-link">CRM Development</a>
-        <a href="services/zoho-creator-development/" class="error-nav-link">Creator ERP</a>
-        <a href="services/zoho-api-integrations/" class="error-nav-link">API Integrations</a>
-        <a href="insights/" class="error-nav-link">Insights</a>
+        <a href="services/" class="error-nav-link">CRM Development</a>
+        <a href="services/" class="error-nav-link">Creator ERP</a>
+        <a href="services/" class="error-nav-link">API Integrations</a>
         <a href="about-prince-yadav/" class="error-nav-link">About</a>
       </div>
 

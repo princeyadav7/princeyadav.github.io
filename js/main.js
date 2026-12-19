@@ -205,7 +205,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 📧 Email Prince (princeyadav841@gmail.com) &rarr;
               </a>
               <a href="https://wa.me/919794571928?text=${encodeURIComponent('Hi Prince, I would like to discuss a Zoho project:\n' + requirement)}" target="_blank" rel="noopener noreferrer" style="color:#4ADE80; text-decoration:underline; font-weight:600;">
-                💬 WhatsApp (+91 97945 71928) &rarr;
+                💬 WhatsApp (+91 9794571928) &rarr;
               </a>
             </div>
           `;
@@ -229,89 +229,102 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // ─── 7. 3D CONNECTED BUSINESS OPERATIONS ENGINE ─────
-  const grandCard = document.getElementById('grand3dCard');
-  if (grandCard) {
-    const grandViewport = document.getElementById('grandViewport');
-    const grandWorld = document.getElementById('grandWorld');
-    const moduleNodes = document.querySelectorAll('.module-3d-node');
-    const activeLaserPath = document.getElementById('activeLaserPath');
-
-    const moduleKeys = ['marketing', 'sales', 'procurement', 'inventory', 'finance', 'service', 'hr'];
-    let currentModIndex = 0;
-    let autoFlowTimer = null;
-    let isUserHovering = false;
-
-    function activateModule(key) {
-      moduleNodes.forEach(node => {
-        if (node.dataset.module === key) {
-          node.classList.add('is-active');
-        } else {
-          node.classList.remove('is-active');
-        }
-      });
-
-      currentModIndex = moduleKeys.indexOf(key);
-
-      // Micro laser pulse accent on switch
-      if (activeLaserPath) {
-        activeLaserPath.style.animationDuration = '2s';
-        setTimeout(() => {
-          activeLaserPath.style.animationDuration = '5s';
-        }, 800);
+  // ── Daily Rotating Hero Photograph (IT, CRM, Manufacturing, Operations, Management) ──
+  const dailyHeroImg = document.getElementById('daily-hero-photo');
+  if (dailyHeroImg) {
+    const itOpsPhotos = [
+      {
+        url: 'https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1200&q=85',
+        alt: 'IT systems and CRM architecture strategy session'
+      },
+      {
+        url: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=85',
+        alt: 'CRM analytics dashboard and enterprise operations metrics'
+      },
+      {
+        url: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=85',
+        alt: 'Modern manufacturing operations and industrial systems engineering'
+      },
+      {
+        url: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=85',
+        alt: 'Enterprise software management and operational reporting'
+      },
+      {
+        url: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=85',
+        alt: 'IT consulting and cross-functional operations management team'
+      },
+      {
+        url: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=85',
+        alt: 'Software development and IT infrastructure workspace'
+      },
+      {
+        url: 'https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=1200&q=85',
+        alt: 'Automated manufacturing and supply chain management'
       }
-    }
+    ];
 
-    // Interactive node hover & click
-    moduleNodes.forEach(node => {
-      node.addEventListener('click', () => {
-        const modKey = node.dataset.module;
-        activateModule(modKey);
-      });
-      node.addEventListener('mouseenter', () => {
-        isUserHovering = true;
-        const modKey = node.dataset.module;
-        activateModule(modKey);
-      });
-      node.addEventListener('mouseleave', () => {
-        isUserHovering = false;
+    const dayIndex = Math.floor(Date.now() / 86400000) % itOpsPhotos.length;
+    const chosen = itOpsPhotos[dayIndex];
+    const localFallback = 'images/profile.jpeg';
+
+    dailyHeroImg.onerror = () => {
+      if (!dailyHeroImg.src.endsWith(localFallback)) {
+        dailyHeroImg.src = localFallback;
+      }
+    };
+    dailyHeroImg.src = chosen.url;
+    dailyHeroImg.alt = chosen.alt;
+  }
+
+  // ── Active Nav State Highlighting ──
+  const currentPath = window.location.pathname;
+  document.querySelectorAll('.nav-item').forEach((link) => {
+    const href = link.getAttribute('href');
+    if (!href) return;
+    const cleanHref = href.replace(/^\.\.\//, '').replace(/\/$/, '');
+    if (cleanHref && currentPath.includes('/' + cleanHref)) {
+      link.classList.add('active');
+    }
+  });
+
+  // ── Services Page: Category Filter & Inquiry Form Pre-Fill ──
+  const filterBtns = document.querySelectorAll('.services-filter-btn');
+  const serviceCards = document.querySelectorAll('.service-app-card');
+  const servicesResultsCount = document.getElementById('services-results-count');
+  if (filterBtns.length && serviceCards.length) {
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+        filterBtns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        let visibleCount = 0;
+        serviceCards.forEach((card) => {
+          const cat = card.getAttribute('data-category');
+          const show = (filter === 'all' || cat === filter);
+          card.style.display = show ? 'flex' : 'none';
+          if (show) visibleCount++;
+        });
+
+        if (servicesResultsCount) {
+          servicesResultsCount.textContent = `Showing ${visibleCount} service${visibleCount === 1 ? '' : 's'}`;
+        }
       });
     });
-
-    // 3D Mouse Parallax Tilt
-    if (grandViewport && grandWorld) {
-      const defaultRotX = 54;
-      const defaultRotZ = -26;
-
-      grandViewport.addEventListener('mousemove', (e) => {
-        const rect = grandViewport.getBoundingClientRect();
-        const x = (e.clientX - rect.left) / rect.width - 0.5;
-        const y = (e.clientY - rect.top) / rect.height - 0.5;
-
-        const rotX = defaultRotX - y * 10;
-        const rotZ = defaultRotZ + x * 10;
-
-        grandWorld.style.transform = `rotateX(${rotX}deg) rotateZ(${rotZ}deg)`;
-      });
-
-      grandViewport.addEventListener('mouseleave', () => {
-        grandWorld.style.transform = `rotateX(${defaultRotX}deg) rotateZ(${defaultRotZ}deg)`;
-      });
-    }
-
-    // Auto-cycle through connected nodes smoothly
-    function startAutoFlow() {
-      clearInterval(autoFlowTimer);
-      autoFlowTimer = setInterval(() => {
-        if (!isUserHovering) {
-          currentModIndex = (currentModIndex + 1) % moduleKeys.length;
-          activateModule(moduleKeys[currentModIndex]);
-        }
-      }, 3200);
-    }
-
-    // Initial activation & start
-    activateModule('marketing');
-    startAutoFlow();
   }
+
+  document.querySelectorAll('.service-app-link').forEach((link) => {
+    link.addEventListener('click', () => {
+      const card = link.closest('.service-app-card');
+      const serviceName = link.getAttribute('data-service') || (card ? card.querySelector('.service-app-title')?.textContent?.trim() : '');
+      const reqInput = document.getElementById('cta-requirement');
+      const nameInput = document.getElementById('cta-name');
+      if (reqInput && serviceName) {
+        reqInput.value = `I'd like to discuss ${serviceName} for my business.`;
+      }
+      if (nameInput) {
+        setTimeout(() => nameInput.focus({ preventScroll: true }), 400);
+      }
+    });
+  });
 });

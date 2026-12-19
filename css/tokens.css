@@ -1,75 +1,75 @@
 /* =====================================================
-   tokens.css — Editorial Design System & Tokens
+   tokens.css — Zoho-Inspired 4-Color Design System
    Prince Yadav — Independent Zoho Systems Consultant
    ===================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Lato:wght@400;700&display=swap');
 
 :root {
-  /* ── Surface & Canvas ────────────────────────────── */
-  --bg: #F7F7F4;
-  /* Warm off-white editorial background */
-  --bg-subtle: #EFEFED;
-  /* Slightly deeper neutral for section contrast */
-  --bg-tint: #FBFBFA;
-  /* Elevated surface */
-  --surface: #FFFFFF;
-  /* Pure card/modal surface */
-  --bg-dark: #121316;
-  /* Deep obsidian for high-contrast statements */
-  --surface-dark: #181A1F;
+  /* ── Zoho 6-Color Palette ────────────────────────── */
+  --white:  #FFFFFF;
+  --black:  #000000;
+  --red:    #E42527;
+  --green:  #089949;
+  --blue:   #226DB4;
+  --yellow: #F9B21D;
+  --font:   'Figtree', 'Lato', system-ui, sans-serif;
 
-  /* ── Editorial Hairlines & Dividers ──────────────── */
-  --border: #E5E5DE;
-  /* 1px hairline border */
-  --border-subtle: #EEEEEA;
-  /* Ultra faint separator */
-  --border-strong: #C8C8BF;
-  /* Focus or hovered border */
-  --border-dark: #2A2D35;
-  /* Hairline for dark containers */
+  /* ── Surface & Canvas ────────────────────────────── */
+  --bg:           var(--white);
+  --bg-subtle:    var(--white);
+  --bg-tint:      var(--white);
+  --surface:      var(--white);
+  --bg-dark:      var(--black);
+  --surface-dark: var(--black);
+  --bg-footer:    var(--black);
+
+  /* ── Borders (No Harsh Black Thin Lines) ─────────── */
+  --border:        transparent;
+  --border-subtle: transparent;
+  --border-strong: var(--blue);
+  --border-dark:   var(--white);
 
   /* ── Typography & Contrast Hierarchy ─────────────── */
-  --text: #131417;
-  /* Deep charcoal (not harsh pitch black) */
-  --text-body: #3F424A;
-  /* Comfortable editorial reading tone */
-  --text-muted: #6C707B;
-  /* Secondary editorial descriptions */
-  --text-faint: #9CA0AA;
-  /* Captions, timestamps, mono index */
-  --text-inverse: #F7F7F4;
-  --text-inverse-muted: #9CA0AA;
+  --text:               var(--black);
+  --text-body:          var(--black);
+  --text-muted:         var(--black);
+  --text-faint:         var(--black);
+  --text-inverse:       var(--white);
+  --text-inverse-muted: var(--white);
 
-  /* ── Restrained Signature Accent (Warm Bronze / Ochre) */
-  --accent: #9E7649;
-  /* Architectural warm bronze */
-  --accent-hover: #825F37;
-  --accent-light: #F3EDE4;
-  --accent-tint: rgba(158, 118, 73, 0.07);
+  /* ── Zoho Signature Accents ──────────────────────── */
+  --accent:       var(--red);
+  --accent-hover: var(--red);
+  --accent-light: var(--white);
+  --accent-tint:  var(--white);
+  --light-accent: var(--blue);
+  --link:         var(--blue);
+  --success:      var(--green);
+  --highlight:    var(--yellow);
 
-  /* ── Proportional Radii (Restrained & Architectural) */
+  /* ── Proportional Radii ──────────────────────────── */
   --r-none: 0px;
-  --r-xs: 2px;
-  --r-sm: 4px;
-  --r: 6px;
-  --r-md: 8px;
+  --r-xs:   2px;
+  --r-sm:   4px;
+  --r:      6px;
+  --r-md:   8px;
   --r-full: 9999px;
 
-  /* ── Shadows (Barely Visible / Flat Graphic Elevation) */
-  --sh-subtle: 0 2px 8px -2px rgba(19, 20, 23, 0.04);
-  --sh-elevated: 0 12px 32px -8px rgba(19, 20, 23, 0.06);
+  /* ── Flat Graphic Elevation (No Gray Shadows) ────── */
+  --sh-subtle:   none;
+  --sh-elevated: none;
 
-  /* ── Spacing Rhythm ─────────────────────────────── */
-  --container-max: 1260px;
+  /* ── Spacing Rhythm ──────────────────────────────── */
+  --container-max:  1240px;
   --container-read: 780px;
-  --sp-section: 120px;
-  --sp-section-sm: 80px;
+  --sp-section:     140px;
+  --sp-section-sm:  100px;
 
-  /* ── Transitions ────────────────────────────────── */
-  --tr-fast: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+  /* ── Transitions ─────────────────────────────────── */
+  --tr-fast:   all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
   --tr-smooth: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-  --tr-slow: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  --tr-slow:   all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 /* ─── RESET & DEFAULTS ──────────────────────────────── */
@@ -85,29 +85,38 @@ html {
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background-color: var(--bg);
+  background-color: var(--white);
 }
 
 body {
-  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family: var(--font);
   font-weight: 400;
-  background-color: var(--bg);
-  color: var(--text);
-  line-height: 1.65;
-  font-size: 16px;
-  letter-spacing: -0.01em;
+  background-color: var(--white);
+  color: var(--black);
+  line-height: 1.6;
+  font-size: 18px;
   overflow-x: hidden;
 }
 
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font);
+  font-weight: 600;
+}
+
 ::selection {
-  background: var(--text);
-  color: var(--bg);
+  background: var(--blue);
+  color: var(--white);
 }
 
 a {
   text-decoration: none;
   color: inherit;
   transition: var(--tr-fast);
+}
+
+:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
 }
 
 ul,
@@ -136,16 +145,16 @@ button {
   cursor: pointer;
 }
 
-/* ─── EDITORIAL MONO LABELS ─────────────────────────── */
+/* ─── EYEBROW LABELS ────────────────────────────────── */
 .mono-label {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.76rem;
-  letter-spacing: 0.08em;
+  font-family: var(--font);
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--text-muted);
-  font-weight: 500;
+  color: var(--blue);
+  font-weight: 600;
 }
 
 .mono-accent {
-  color: var(--accent);
+  color: var(--red);
 }

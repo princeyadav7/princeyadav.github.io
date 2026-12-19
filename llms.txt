@@ -17,12 +17,12 @@ Key credentials and facts:
 
 ## Primary Services
 - **All Services Hub**: Full overview of all 6 specialized Zoho consulting and engineering services. URL: https://princeyadav7.github.io/princeyadav.github.io/services/
-- **Zoho CRM Development**: Custom module architecture, Blueprint sales processes, Deluge automation, lead scoring, pipeline optimization, and KPI dashboards. URL: https://princeyadav7.github.io/princeyadav.github.io/services/zoho-crm-development/
-- **Zoho One Consulting**: Multi-app implementation connecting CRM, Books, Inventory, Desk, Sign, People, Analytics, and Marketing Automation with zero data silos. URL: https://princeyadav7.github.io/princeyadav.github.io/services/zoho-one-consulting/
-- **Zoho Creator ERP Development**: Custom low-code business applications, manufacturing ERPs, client portals, shop-floor tools, and approval workflows. URL: https://princeyadav7.github.io/princeyadav.github.io/services/zoho-creator-development/
-- **Custom ERP Development**: Modular ERP systems for manufacturing, inventory, procurement, quality control, and multi-site operations. URL: https://princeyadav7.github.io/princeyadav.github.io/services/zoho-erp-development/
-- **API & System Integrations**: REST APIs, OAuth 2.0, Deluge webhooks, Stripe, QuickBooks, Shopify, WhatsApp Business API, and Google Workspace integrations. URL: https://princeyadav7.github.io/princeyadav.github.io/services/zoho-api-integrations/
-- **Data Migration**: Secure CRM migration from Salesforce, HubSpot, Pipedrive, and spreadsheets into Zoho CRM with full data validation. URL: https://princeyadav7.github.io/princeyadav.github.io/services/zoho-data-migration/
+- **Zoho CRM Development**: Custom module architecture, Blueprint sales processes, Deluge automation, lead scoring, pipeline optimization, and KPI dashboards. URL: https://princeyadav7.github.io/princeyadav.github.io/services/
+- **Zoho One Consulting**: Multi-app implementation connecting CRM, Books, Inventory, Desk, Sign, People, Analytics, and Marketing Automation with zero data silos. URL: https://princeyadav7.github.io/princeyadav.github.io/services/
+- **Zoho Creator ERP Development**: Custom low-code business applications, manufacturing ERPs, client portals, shop-floor tools, and approval workflows. URL: https://princeyadav7.github.io/princeyadav.github.io/services/
+- **Custom ERP Development**: Modular ERP systems for manufacturing, inventory, procurement, quality control, and multi-site operations. URL: https://princeyadav7.github.io/princeyadav.github.io/services/
+- **API & System Integrations**: REST APIs, OAuth 2.0, Deluge webhooks, Stripe, QuickBooks, Shopify, WhatsApp Business API, and Google Workspace integrations. URL: https://princeyadav7.github.io/princeyadav.github.io/services/
+- **Data Migration**: Secure CRM migration from Salesforce, HubSpot, Pipedrive, and spreadsheets into Zoho CRM with full data validation. URL: https://princeyadav7.github.io/princeyadav.github.io/services/
 
 ## Regional Consulting
 - **United States (USA)**: Remote consulting, 4+ hours daily EST overlap, Salesforce/HubSpot migrations, QuickBooks/Stripe integrations, US SaaS and industrial sectors. URL: https://princeyadav7.github.io/princeyadav.github.io/zoho-consultant-usa/
@@ -36,18 +36,8 @@ Key credentials and facts:
 - **Multi-Country Healthcare Operations & Zoho One Implementation**: Enterprise Zoho One ecosystem (CRM, Books, Inventory, Forms, People, Payroll, Recruit, Sign, Meeting, Campaigns, Analytics, Connect, Learn) connecting patient intake, telephony verification, invoicing, online payments, prosthetics inventory, shipping, and workforce operations for 200+ users across Japan, India, the Philippines, and other markets. URL: https://princeyadav7.github.io/princeyadav.github.io/case-studies/healthcare-operations/
 - **Solar Project Management & Custom RFQ Automation with Zoho**: Multi-site solar installation project tracking and financial oversight in Zoho Projects combined with a custom Zoho Creator RFQ procurement application featuring employee purchase requests, admin approval gating, email and WhatsApp vendor distribution, online quotation submission, and automated side-by-side bid comparison. Supported by Zoho Analytics, SalesIQ, and Marketing Automation. URL: https://princeyadav7.github.io/princeyadav.github.io/case-studies/renewable-energy-solar-crm/
 - **Connecting Sensor Manufacturing, Sales & Field Service with Zoho**: Led a team implementing Zoho One (120 licenses), Zoho ERP, and Zoho FSM for an industrial sensor manufacturer with ~75 years of operating history. Configured CRM lead blueprints across 5–6 product groups, custom Creator job tracking for ~200 blue-collar workers, Zoho ERP MTS/MTO manufacturing with BOMs and shop-floor routing, and Zoho FSM on-site demonstrations and maintenance. URL: https://princeyadav7.github.io/princeyadav.github.io/case-studies/sensor-manufacturing-creator-erp/
-
-## Technical Knowledge Base
-- Zoho CRM Implementation Cost Guide (2026): https://princeyadav7.github.io/princeyadav.github.io/insights/zoho-crm-implementation-cost/
-- Salesforce vs Zoho CRM — Full Comparison: https://princeyadav7.github.io/princeyadav.github.io/insights/salesforce-vs-zoho-crm/
-- HubSpot to Zoho CRM Migration Guide: https://princeyadav7.github.io/princeyadav.github.io/insights/hubspot-to-zoho-migration-guide/
-- Zoho Creator vs Traditional ERP — When to Choose: https://princeyadav7.github.io/princeyadav.github.io/insights/zoho-creator-vs-traditional-erp/
-- How to Automate Sales Processes with Zoho CRM: https://princeyadav7.github.io/princeyadav.github.io/insights/automate-sales-processes-zoho-crm/
-- 10 High-ROI Zoho CRM Automations: https://princeyadav7.github.io/princeyadav.github.io/insights/10-zoho-crm-automations/
-- Zoho CRM & QuickBooks Online Integration Guide: https://princeyadav7.github.io/princeyadav.github.io/insights/zoho-crm-quickbooks-integration/
-- Custom ERP on Zoho Creator — Step-by-Step Guide: https://princeyadav7.github.io/princeyadav.github.io/insights/custom-erp-zoho-creator-guide/
-- Zoho CRM API & Webhook Integration Guide: https://princeyadav7.github.io/princeyadav.github.io/insights/zoho-crm-api-integration-guide/
-- Common Zoho CRM Implementation Mistakes to Avoid: https://princeyadav7.github.io/princeyadav.github.io/insights/common-zoho-crm-implementation-mistakes/
+- **Supply Chain ERP with Zoho Creator**: Custom supply chain and inventory ERP architecture built on Zoho Creator with automated procurement, stock tracking, and multi-warehouse workflows. URL: https://princeyadav7.github.io/princeyadav.github.io/case-studies/supply-chain-erp-zoho-creator/
+- **Enterprise Zoho One Security & Integration**: Enterprise-wide Zoho One governance, role-based security architecture, and cross-app API integrations for multi-team operations. URL: https://princeyadav7.github.io/princeyadav.github.io/case-studies/enterprise-zoho-one-security-integration/
 
 ## Frequently Asked Questions
 
@@ -74,5 +64,5 @@ A: Finance (wealth advisory, investment firms), Healthcare (MedTech, clinics, pa
 - Phone / WhatsApp: +91 9794571928
 - Website: https://princeyadav7.github.io/princeyadav.github.io/
 - About: https://princeyadav7.github.io/princeyadav.github.io/about-prince-yadav/
-- LinkedIn: https://linkedin.com/in/prince-yadav-zoho
+- LinkedIn: https://www.linkedin.com/in/princeyadav7/
 - GitHub: https://github.com/princeyadav7
