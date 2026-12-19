@@ -25,9 +25,9 @@ Key credentials and facts:
 - **Data Migration**: Secure CRM migration from Salesforce, HubSpot, Pipedrive, and spreadsheets into Zoho CRM with full data validation. URL: https://princeyadav7.github.io/princeyadav.github.io/services/
 
 ## Regional Consulting
-- **United States (USA)**: Remote consulting, 4+ hours daily EST overlap, Salesforce/HubSpot migrations, QuickBooks/Stripe integrations, US SaaS and industrial sectors. URL: https://princeyadav7.github.io/princeyadav.github.io/zoho-consultant-usa/
-- **Europe (EU)**: CET timezone alignment, multi-currency Zoho Books, GDPR-aware data practices, Creator ERP for manufacturing. URL: https://princeyadav7.github.io/princeyadav.github.io/zoho-consultant-europe/
-- **United Kingdom (UK)**: GMT alignment, UK VAT invoicing, Zoho Books integration, CRM automation for UK service businesses. URL: https://princeyadav7.github.io/princeyadav.github.io/zoho-consultant-uk/
+- **United States (USA)**: Remote consulting, 4+ hours daily EST overlap, Salesforce/HubSpot migrations, QuickBooks/Stripe integrations, US SaaS and industrial sectors.
+- **Europe (EU)**: CET timezone alignment, multi-currency Zoho Books, GDPR-aware data practices, Creator ERP for manufacturing.
+- **United Kingdom (UK)**: GMT alignment, UK VAT invoicing, Zoho Books integration, CRM automation for UK service businesses.
 
 ## Notable Case Studies
 - **Financial Services CRM (Bajaj Capital)**: 300K+ records migrated, omni-channel lead capture from Google Ads, Facebook, and webinars. Round-robin routing for 300+ advisors. Lead-to-advisor handoff cut from 24 hours to under 5 minutes. Annual savings: $120K. URL: https://princeyadav7.github.io/princeyadav.github.io/case-studies/financial-services-crm/

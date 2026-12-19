@@ -699,7 +699,7 @@
   .cs-tech-grid { grid-template-columns: 1fr; }
   .cs-skills-grid { grid-template-columns: 1fr; }
   .cs-arch-card { padding: 18px 14px; }
-  .cta-box-title { font-size: 1.25rem; }
+  .cta-box-title { font-size: clamp(1.65rem, 6.5vw, 2.2rem); }
   .consultation-cta-box { padding: 28px 20px; }
 }
 @media (prefers-reduced-motion: reduce) {
